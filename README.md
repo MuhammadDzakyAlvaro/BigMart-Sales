@@ -31,7 +31,7 @@ Sales data is available, but there is no analytical model that predicts `Item_Ou
 
 ## Dataset
 
-`Train.csv` contains **8,523 records** of product-outlet sales, covering **1,559 products** sold across **10 outlets**, with 12 columns. Source: [add dataset source link and license here].
+`Train.csv` contains **8,523 records** of product-outlet sales, covering **1,559 products** sold across **10 outlets**, with 12 columns. Source: [https://www.kaggle.com/code/yonatanrabinovich/bigmart-sales-data-analysis-and-prediction#5.-Preprocessing-and-Data-Analysis].
 
 | Group | Columns |
 |---|---|
